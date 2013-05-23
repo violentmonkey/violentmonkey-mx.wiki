@@ -12,7 +12,7 @@ Alipay: <https://me.alipay.com/gera2ld>
 
 Introduction
 ---
-The primary [Violentmonkey](http://github.com/gera2ld/Violentmonkey) is a user script manager for Opera. This is a secondary version developed for [Maxthon](http://www.maxthon.com/). Violentmonkey for Maxthon provides a solution for Maxthon users to install and manage user scripts from <http://userscripts.org> easily.
+The primary [Violentmonkey](http://github.com/gera2ld/Violentmonkey) ![Violentmonkey](http://github.com/gera2ld/Violentmonkey/wiki/icon64.png) is a user script manager for Opera. This is a secondary version developed for [Maxthon](http://www.maxthon.com/). Violentmonkey for Maxthon provides a solution for Maxthon users to install and manage user scripts from <http://userscripts.org> easily.
 
 Features
 ---
