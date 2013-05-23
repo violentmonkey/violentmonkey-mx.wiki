@@ -4,7 +4,7 @@ Welcome to the wiki page of Violentmonkey for Maxthon!
 * [FAQ](wiki/FAQ)
 * [Changelog](wiki/changelog)
 * [Multilingual](http://github.com/gera2ld/Violentmonkey/wiki/i18n)
-* 中文用户[点此](http://gera2ld.blog.163.com/blog/static/18801729620130270102672/)。  
+* 中文用户[点此](http://gera2ld.blog.163.com/blog/static/18801729620130270102672/)。
 
 Donate
 ---
@@ -27,19 +27,19 @@ Downloads
 ---
 * [Official release](http://extension.maxthon.com/detail/index.php?view_id=1680)
 * [Violentmonkey 2 (the latest version)](wiki/violentmonkey.mxaddon): requires Maxthon 4, recommended
-* [Violentmonkey 1](wiki/Violentmonkey1.mxaddon): for Maxthon 3
+* [Violentmonkey 1](wiki/Violentmonkey1.mxaddon): compatible with Maxthon 3
 
 History
 ---
 * Maxthon v3: **Violentmonkey 1** works. Not so efficient due to the deficiency of Maxthon in data transfer.
 * Maxthon v4.0.3.5000: **Violentmonkey 2** starts here. Data transfer was improved in Maxthon and new storage format was used in Violentmonkey.
 * Maxthon v4.0.5.2000: Better performance. Maxthon does not get stuck in pages with many frames any more.
-* To be improved: Extension data loss due to a wrong place (the %TMP% folder) to put files.
+* To be improved: Extension data loss due to a wrong place (the %TMP% folder) to put files, temporarily solved by a automatic backup module.
 
 About
 ---
 * **Author**: Gerald \<<gera2ld@163.com>\>
-* **Translators**: (sort by submitted)
+* **Translators**: (sorted by submit time)
  * zh: Gerald
  * fr: 10ours
  * cs: ahoj1234
