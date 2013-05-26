@@ -3,7 +3,7 @@ Violentmonkey for Maxthon
 Welcome to the wiki page of Violentmonkey for Maxthon!
 * [FAQ](wiki/FAQ)
 * [Changelog](wiki/changelog)
-* [Multilingual](http://github.com/gera2ld/Violentmonkey/wiki/i18n)
+* [Multilingual](wiki/i18n)
 * [About](http://github.com/gera2ld/Violentmonkey/wiki/About)
 * 中文用户[点此](http://gera2ld.blog.163.com/blog/static/18801729620130270102672/)。
 
@@ -31,4 +31,4 @@ History
 * Maxthon v3: **Violentmonkey 1** works. Not so efficient due to the deficiency of Maxthon in data transfer.
 * Maxthon v4.0.3.5000: **Violentmonkey 2** starts here. Data transfer was improved in Maxthon and new storage format was used in Violentmonkey.
 * Maxthon v4.0.5.2000: Better performance. Maxthon does not get stuck in pages with many frames any more.
-* To be improved: Extension data loss due to a wrong place (the %TMP% folder) to put files, temporarily solved by a automatic backup module.
+* To be improved: Extension data loss due to a wrong place (the `%TMP%` folder) to put files, temporarily solved by a automatic backup module.
