@@ -7,6 +7,8 @@ Welcome to the wiki page of Violentmonkey for Maxthon!
 * [About](http://github.com/gera2ld/Violentmonkey/wiki/About)
 * 中文用户[点此](http://gera2ld.blog.163.com/blog/static/18801729620130270102672/)。
 
+[![捐助](https://img.alipay.com/sys/personalprod/style/mc/btn-index.png)](http://me.alipay.com/gera2ld)
+
 Introduction
 ---
 The primary [Violentmonkey](http://github.com/gera2ld/Violentmonkey) ![Violentmonkey](http://github.com/gera2ld/Violentmonkey/wiki/icon64.png) is a user script manager for Opera. This is a secondary version developed for [Maxthon](http://www.maxthon.com/). Violentmonkey for Maxthon provides a solution for Maxthon users to install and manage user scripts from <http://userscripts.org> easily.
