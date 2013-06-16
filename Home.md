@@ -1,11 +1,12 @@
 Violentmonkey for Maxthon
 ===
+_中文用户[点此](wiki/暴力猴傲游版)_
+
 Welcome to the wiki page of Violentmonkey for Maxthon!
 * [FAQ](wiki/FAQ)
 * [Changelog](wiki/changelog)
 * [Multilingual](wiki/i18n)
 * [About](http://github.com/gera2ld/Violentmonkey/wiki/About)
-* 中文用户[点此](http://gera2ld.blog.163.com/blog/static/18801729620130270102672/)。
 
 [![捐助](https://img.alipay.com/sys/personalprod/style/mc/btn-index.png)](http://me.alipay.com/gera2ld)
 
@@ -19,7 +20,7 @@ Features
 1. Update automatically according to the meta data.
 1. Run scripts in order as shown in the list.
 1. GM functions are supported.
-1. Local *.user.js* files can be installed by dragging into Maxthon.
+1. Local `.user.js` files can be installed by dragging into Maxthon.
 1. Support import from and export to a zip file.
 
 Downloads
