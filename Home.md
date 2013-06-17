@@ -1,5 +1,3 @@
-Violentmonkey for Maxthon
-===
 _中文用户[点此](wiki/暴力猴傲游版)_
 
 Welcome to the wiki page of Violentmonkey for Maxthon!
