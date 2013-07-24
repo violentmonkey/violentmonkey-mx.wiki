@@ -6,8 +6,6 @@ Welcome to the wiki page of Violentmonkey for Maxthon!
 * [Multilingual](wiki/i18n)
 * [About](http://github.com/gera2ld/Violentmonkey/wiki/About)
 
-[![捐助](https://img.alipay.com/sys/personalprod/style/mc/btn-index.png)](http://me.alipay.com/gera2ld)
-
 Introduction
 ---
 The primary [Violentmonkey](http://github.com/gera2ld/Violentmonkey) ![Violentmonkey](http://github.com/gera2ld/Violentmonkey/wiki/icon64.png) is a user script manager for Opera. This is a secondary version developed for [Maxthon](http://www.maxthon.com/). Violentmonkey for Maxthon provides a solution for Maxthon users to install and manage user scripts from <http://userscripts.org> easily.
@@ -32,4 +30,4 @@ History
 * Maxthon v3: **Violentmonkey 1** works. Not so efficient due to the deficiency of Maxthon in data transfer.
 * Maxthon v4.0.3.5000: **Violentmonkey 2** starts here. Data transfer was improved in Maxthon and new storage format was used in Violentmonkey.
 * Maxthon v4.0.5.2000: Better performance. Maxthon does not get stuck in pages with many frames any more.
-* To be improved: Extension data loss due to a wrong place (the `%TMP%` folder) to put files, temporarily solved by a automatic backup module.
+* Maxthon v4.1.1.1600: Extension data was saved to appdata instead of `%TMP%` so that accidental data loss should not happen again.
