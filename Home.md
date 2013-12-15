@@ -12,11 +12,10 @@ The primary [Violentmonkey](http://github.com/gera2ld/Violentmonkey) ![Violentmo
 
 Features
 ---
-1. Install scripts from <http://userscripts.org> and <http://j.mozest.com>.
+1. Install remote and local scripts, support servers such as <http://userscripts.org>.
 1. Update automatically according to the meta data.
 1. Run scripts in order as shown in the list.
 1. GM functions are supported.
-1. Local `.user.js` files can be installed by dragging into Maxthon.
 1. Support import from and export to a zip file.
 
 Downloads
