@@ -4,7 +4,7 @@ Welcome to the wiki page of Violentmonkey for Maxthon!
 * [FAQ](wiki/FAQ)
 * [Changelog](wiki/changelog)
 * [Multilingual](wiki/i18n)
-* [About](http://github.com/gera2ld/Violentmonkey/wiki/About)
+* [Donate](http://geraldl.ml/pay?from=vm-mx)
 
 Introduction
 ---
