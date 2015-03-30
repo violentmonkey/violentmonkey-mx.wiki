@@ -1,5 +1,5 @@
 ###Where is the data stored?
-Since extensions of _**Opera**_ do not have the permission to read or write in local drives, all the scripts are stored in the extension storage. Scripts can be exported to a zip file in Options > Advanced.
+Since extensions of **Opera** do not have the permission to read or write in local drives, all the scripts are stored in the extension storage. Scripts can be exported to a zip file in Options > Advanced.
 
 ###Global excludes
 Works just like `@exclude` but for all scripts. Check [Greasemonkey docs](http://wiki.greasespot.net/Include_and_exclude_rules) for more details.
